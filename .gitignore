@@ -20,8 +20,5 @@ models/
 .vscode/
 *.iml
 
-# Saídas de notebooks
-notebooks/*.csv
-notebooks/*.png
-notebooks/.ipynb_checkpoints/
-notebooks/*.ipynb_checkpoints*
+# Notebooks de testes
+notebooks/
